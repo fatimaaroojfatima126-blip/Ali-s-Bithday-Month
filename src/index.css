@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-burgundy: #751D2A;
+    --color-deep-red: #A61924;
+    --color-cream: #F6EBDD;
+    --color-soft-beige: #E9D7C0;
+    --color-metallic-gold: #C69A45;
+    --color-dark-chocolate: #241714;
+    --color-electric-blue: #00CFFF;
+  }
+}
+
+/* Editorial & Canva Scrapbook Fonts */
+.font-serif-display {
+  font-family: 'DM Serif Display', 'Playfair Display', serif;
+}
+
+.font-editorial {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-classic {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-display {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.06em;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+.font-body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Warm Kraft & Cream Paper Textures */
+.paper-cream {
+  background-color: #F6EBDD;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(198, 154, 69, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(117, 29, 42, 0.04) 0%, transparent 40%),
+    linear-gradient(rgba(36, 23, 20, 0.02) 1px, transparent 1px);
+  background-size: auto, auto, 100% 24px;
+}
+
+.paper-beige {
+  background-color: #E9D7C0;
+  background-image: radial-gradient(circle at 50% 50%, rgba(198, 154, 69, 0.06) 0%, transparent 60%);
+}
+
+.paper-burgundy {
+  background-color: #751D2A;
+  background-image: radial-gradient(circle at 50% 0%, rgba(166, 25, 36, 0.4) 0%, transparent 70%);
+}
+
+.paper-chocolate {
+  background-color: #241714;
+  background-image: radial-gradient(circle at 50% 30%, rgba(117, 29, 42, 0.25) 0%, transparent 70%);
+}
+
+/* Halftone Risograph Comic Texture */
+.bg-riso-dots {
+  background-image: radial-gradient(rgba(198, 154, 69, 0.14) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.bg-riso-dots-dark {
+  background-image: radial-gradient(rgba(198, 154, 69, 0.1) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+
+/* Scrapbook Layering & Drop Shadows */
+.shadow-scrapbook {
+  box-shadow: 0 16px 36px -8px rgba(36, 23, 20, 0.45), 0 6px 12px -4px rgba(36, 23, 20, 0.3);
+}
+
+.shadow-scrapbook-lg {
+  box-shadow: 0 24px 50px -12px rgba(36, 23, 20, 0.6), 0 8px 18px -6px rgba(36, 23, 20, 0.35);
+}
+
+.shadow-scrapbook-sm {
+  box-shadow: 0 8px 20px -4px rgba(36, 23, 20, 0.35);
+}
+
+/* Handcrafted Borders */
+.border-gold-frame {
+  border: 2px solid #C69A45;
+  box-shadow: inset 0 0 0 3px rgba(198, 154, 69, 0.25);
+}
+
+.border-vintage {
+  border: 2px solid #241714;
+  box-shadow: 4px 4px 0px #241714;
+}
+
+.border-vintage-gold {
+  border: 2px solid #C69A45;
+  box-shadow: 4px 4px 0px rgba(198, 154, 69, 0.5);
+}
+
+/* Floating Animations */
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(0.8deg);
+  }
+}
+
+.animate-float {
+  animation: gentleFloat 4s ease-in-out infinite;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 20s linear infinite;
+}
+
+/* Custom Scrollbar for Love Letter */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E9D7C0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #751D2A;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C69A45;
+}
